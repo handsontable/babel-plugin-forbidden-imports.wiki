@@ -18,11 +18,6 @@ If you are logged then you can generate the release.
 npm run release
 ```
 
-5) Publishing to npm:
-```bash
-npm publish
-```
+5) Make sure the branches `master`, `develop` and [npmjs](https://www.npmjs.com/package/babel-plugin-forbidden-imports) are all updated with the latest version.
 
-6) Make sure the branches `master`, `develop` and [npmjs](https://www.npmjs.com/package/babel-plugin-forbidden-imports) are all updated with the latest version.
-
-7) Update the release notes at https://github.com/handsontable/babel-plugin-forbidden-imports/releases.
+6) Update the release notes at https://github.com/handsontable/babel-plugin-forbidden-imports/releases.
